@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta name="google" content="notranslate">
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://img.youtube.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://www.youtube.com https://noembed.com; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trình phát nhạc VectorSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/player.css">
+</head>
+<body class="player-page">
+  <main class="player-shell">
+    <aside class="local-player local-player-window" aria-label="Trình phát nhạc YouTube">
+      <div class="local-player-bar">
+        <span class="local-player-name">Trình phát nhạc VectorSpace</span>
+        <span class="badge badge-success">YouTube</span>
+      </div>
+      <div class="local-player-panel">
+        <div class="player-video-wrap"><div id="yt-player"></div><button type="button" class="player-gate" id="player-gate" hidden>▶ Bấm để bắt đầu phát nhạc</button></div>
+        <p class="local-player-status player-status" id="player-status" role="status">Đang tải trình phát YouTube...</p>
+        <label class="local-player-range">Tiến độ <span class="local-player-time" id="player-time">00:00 / 00:00</span>
+          <input class="local-player-seek" id="player-seek" type="range" min="0" max="0" step="0.5" value="0" disabled>
+        </label>
+        <div class="local-player-actions">
+          <button type="button" id="player-prev" title="Bài trước">⏮ Trước</button>
+          <button type="button" id="player-play" class="local-player-play">▶ Phát nhạc</button>
+          <button type="button" id="player-next" title="Bài tiếp theo">Sau ⏭</button>
+        </div>
+        <div class="local-player-tools">
+          <button type="button" id="player-replay" title="Nghe lại bài hiện tại từ đầu">↻ Phát lại</button>
+          <button type="button" id="player-stop" title="Dừng nhạc">⏹ Dừng</button>
+          <button type="button" id="player-loop" title="Chế độ lặp danh sách phát" data-mode="all">Lặp: Tất cả</button>
+          <button type="button" id="player-shuffle" title="Phát ngẫu nhiên" aria-pressed="false">Trộn: Tắt</button>
+        </div>
+        <div class="local-player-sound">
+          <button type="button" id="player-mute" aria-label="Tắt hoặc bật tiếng" aria-pressed="false">Tắt tiếng</button>
+          <input id="player-volume" class="local-player-volume" aria-label="Âm lượng" type="range" min="0" max="100" value="60">
+          <span class="local-player-volume-value" id="player-volume-value" aria-hidden="true">60%</span>
+        </div>
+        <form class="player-add" id="player-add-form">
+          <input class="player-add-input" id="player-add-input" type="text" placeholder="Dán link YouTube hoặc mã video..." aria-label="Thêm bài từ YouTube" autocomplete="off">
+          <button type="submit" class="player-add-btn">Thêm bài</button>
+        </form>
+        <section class="local-player-playlist" aria-label="Danh sách phát">
+          <div class="local-player-list-head">
+            <span class="local-player-list-title">Danh sách phát <span class="local-player-count" id="player-count">0 bài</span></span>
+            <span class="player-list-actions">
+              <button type="button" class="local-player-reset" id="player-reset" title="Khôi phục danh sách phát mặc định">Mặc định</button>
+              <button type="button" class="local-player-clear" id="player-clear" title="Xóa toàn bộ danh sách phát">Xóa hết</button>
+            </span>
+          </div>
+          <ol class="local-player-list" id="player-list" aria-label="Danh sách bài hát"></ol>
+          <p class="local-player-empty" id="player-empty" hidden>Danh sách trống. Bấm “Mặc định” để khôi phục hoặc thêm liên kết YouTube ở trên.</p>
+        </section>
+        <p class="player-note">Cửa sổ này giữ nhạc phát liên tục khi bạn chuyển trang ở tab chính. Nhạc chỉ dừng khi bạn bấm “Dừng” hoặc đóng cửa sổ này.</p>
+      </div>
+    </aside>
+  </main>
+  <script src="js/player.js"></script>
+</body>
+</html>
