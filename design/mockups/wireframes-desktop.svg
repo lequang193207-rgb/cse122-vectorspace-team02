@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 940" width="1440" height="940" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <rect width="1440" height="940" fill="#f1f5f9"/>
+  <!-- Header -->
+  <rect x="36" y="24" width="1368" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="60" y="52" fill="#475569" font-size="12" font-weight="700" letter-spacing="1">VECTORSPACE 3D · LOW-FIDELITY WIREFRAMES</text>
+  <text x="60" y="75" fill="#0f172a" font-size="20" font-weight="700">4. Wireframe các màn hình trọng tâm (Khách · Sinh viên · Giảng viên · Quản trị viên)</text>
+  <rect x="1220" y="40" width="160" height="30" rx="15" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="1300" y="60" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">Wireframe · 1440×940</text>
+
+  <!-- Wireframe 1: Trang chủ (index.html) -->
+  <g transform="translate(36, 112)">
+    <rect width="668" height="388" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="668" height="36" rx="12" fill="#e2e8f0"/>
+    <text x="16" y="23" fill="#0f172a" font-size="13" font-weight="700">WF-01 · Trang chủ (index.html — Khách / SV1)</text>
+    <!-- Nav -->
+    <rect x="16" y="48" width="636" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="28" y="56" width="90" height="16" rx="4" fill="#94a3b8"/>
+    <rect x="210" y="58" width="52" height="12" rx="3" fill="#cbd5e1"/>
+    <rect x="274" y="58" width="60" height="12" rx="3" fill="#cbd5e1"/>
+    <rect x="346" y="58" width="66" height="12" rx="3" fill="#cbd5e1"/>
+    <rect x="560" y="54" width="80" height="20" rx="10" fill="#64748b"/>
+    <!-- Hero -->
+    <rect x="16" y="92" width="400" height="128" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="30" y="106" width="160" height="14" rx="7" fill="#cbd5e1"/>
+    <rect x="30" y="128" width="350" height="18" rx="4" fill="#64748b"/>
+    <rect x="30" y="152" width="310" height="12" rx="3" fill="#cbd5e1"/>
+    <rect x="30" y="170" width="270" height="12" rx="3" fill="#cbd5e1"/>
+    <rect x="30" y="192" width="110" height="20" rx="6" fill="#334155"/>
+    <rect x="148" y="192" width="100" height="20" rx="6" fill="#ffffff" stroke="#64748b"/>
+    <!-- Hero Right Card -->
+    <rect x="428" y="92" width="224" height="128" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+    <text x="540" y="136" text-anchor="middle" fill="#64748b" font-size="12" font-weight="600">Cấu trúc 2 tiết / tuần</text>
+    <rect x="444" y="150" width="192" height="24" rx="4" fill="#e2e8f0"/>
+    <rect x="444" y="182" width="192" height="24" rx="4" fill="#e2e8f0"/>
+    <!-- Stats Strip -->
+    <rect x="16" y="232" width="150" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <rect x="178" y="232" width="150" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <rect x="340" y="232" width="150" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <rect x="502" y="232" width="150" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <!-- 7 Topics Grid -->
+    <text x="16" y="298" fill="#334155" font-size="12" font-weight="700">Grid 7 Chuyên đề Đại số tuyến tính (4 cột Desktop → 1 cột Mobile)</text>
+    <rect x="16" y="308" width="150" height="66" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="178" y="308" width="150" height="66" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="340" y="308" width="150" height="66" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="502" y="308" width="150" height="66" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  </g>
+
+  <!-- Wireframe 2: Gallery Vector 3D (vector-visual.html) -->
+  <g transform="translate(736, 112)">
+    <rect width="668" height="388" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="668" height="36" rx="12" fill="#e2e8f0"/>
+    <text x="16" y="23" fill="#0f172a" font-size="13" font-weight="700">WF-02 · Gallery Vector 3D (pages/vector-visual.html — Khách / SV1)</text>
+    <!-- Topic tabs -->
+    <rect x="16" y="48" width="636" height="30" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="24" y="54" width="76" height="18" rx="9" fill="#334155"/>
+    <rect x="108" y="54" width="76" height="18" rx="9" fill="#e2e8f0"/>
+    <rect x="192" y="54" width="76" height="18" rx="9" fill="#e2e8f0"/>
+    <rect x="276" y="54" width="76" height="18" rx="9" fill="#e2e8f0"/>
+    <!-- Left 3D Stage -->
+    <rect x="16" y="90" width="420" height="236" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-dasharray="6 4"/>
+    <line x1="16" y1="90" x2="436" y2="326" stroke="#cbd5e1"/>
+    <line x1="436" y1="90" x2="16" y2="326" stroke="#cbd5e1"/>
+    <rect x="136" y="185" width="180" height="44" rx="8" fill="#ffffff" stroke="#64748b"/>
+    <text x="226" y="211" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">Three.js 3D Canvas</text>
+    <!-- Controls bar -->
+    <rect x="16" y="336" width="420" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="28" y="346" width="56" height="18" rx="4" fill="#334155"/>
+    <rect x="92" y="352" width="220" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="326" y="346" width="96" height="18" rx="4" fill="#e2e8f0"/>
+    <!-- Right Inspector Panel -->
+    <rect x="448" y="90" width="204" height="284" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="462" y="114" fill="#0f172a" font-size="12" font-weight="700">Bảng phân tích 3 pha</text>
+    <rect x="462" y="128" width="176" height="50" rx="6" fill="#e2e8f0"/>
+    <rect x="462" y="188" width="176" height="50" rx="6" fill="#e2e8f0"/>
+    <rect x="462" y="248" width="176" height="50" rx="6" fill="#e2e8f0"/>
+    <rect x="462" y="314" width="176" height="36" rx="6" fill="#334155"/>
+  </g>
+
+  <!-- Wireframe 3: Sinh viên Luyện ma trận (matrix-practice.html) -->
+  <g transform="translate(36, 524)">
+    <rect width="668" height="388" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="668" height="36" rx="12" fill="#e2e8f0"/>
+    <text x="16" y="23" fill="#0f172a" font-size="13" font-weight="700">WF-03 · Luyện ma trận &amp; Làm đề (matrix-practice / exam-taking — SV1)</text>
+    <!-- Header bar -->
+    <rect x="16" y="48" width="636" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="28" y="60" width="220" height="18" rx="4" fill="#64748b"/>
+    <rect x="530" y="58" width="108" height="24" rx="12" fill="#334155"/>
+    <!-- Left Matrix Input -->
+    <rect x="16" y="104" width="310" height="268" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="30" y="128" fill="#0f172a" font-size="12" font-weight="700">Nhập ma trận / Biến đổi sơ cấp</text>
+    <rect x="30" y="144" width="84" height="36" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="122" y="144" width="84" height="36" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="214" y="144" width="84" height="36" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="30" y="188" width="84" height="36" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="122" y="188" width="84" height="36" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="214" y="188" width="84" height="36" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="30" y="242" width="130" height="32" rx="6" fill="#334155"/>
+    <rect x="170" y="242" width="128" height="32" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+    <!-- Right Step-by-step Solution -->
+    <rect x="342" y="104" width="310" height="268" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="356" y="128" fill="#0f172a" font-size="12" font-weight="700">Lời giải từng bước &amp; Chấm điểm /10</text>
+    <rect x="356" y="144" width="282" height="54" rx="6" fill="#e2e8f0"/>
+    <rect x="356" y="208" width="282" height="54" rx="6" fill="#e2e8f0"/>
+    <rect x="356" y="272" width="282" height="54" rx="6" fill="#e2e8f0"/>
+    <rect x="356" y="336" width="140" height="24" rx="12" fill="#475569"/>
+  </g>
+
+  <!-- Wireframe 4: Giảng viên & Quản trị viên -->
+  <g transform="translate(736, 524)">
+    <rect width="668" height="388" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="668" height="36" rx="12" fill="#e2e8f0"/>
+    <text x="16" y="23" fill="#0f172a" font-size="13" font-weight="700">WF-04 · Bảng quản lý &amp; Thống kê (Giảng viên SV2 · Quản trị SV3)</text>
+    <!-- KPI Row -->
+    <rect x="16" y="48" width="150" height="58" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="178" y="48" width="150" height="58" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="340" y="48" width="150" height="58" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="502" y="48" width="150" height="58" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <!-- Filter & Search Bar -->
+    <rect x="16" y="118" width="280" height="32" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="308" y="118" width="120" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="440" y="118" width="100" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="552" y="118" width="100" height="32" rx="6" fill="#334155"/>
+    <!-- CRUD Table -->
+    <rect x="16" y="162" width="636" height="210" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <rect x="16" y="162" width="636" height="34" rx="8" fill="#e2e8f0"/>
+    <text x="30" y="184" fill="#334155" font-size="12" font-weight="700">Tên / Tiêu đề</text>
+    <text x="240" y="184" fill="#334155" font-size="12" font-weight="700">Vai trò / Chuyên đề</text>
+    <text x="410" y="184" fill="#334155" font-size="12" font-weight="700">Trạng thái</text>
+    <text x="540" y="184" fill="#334155" font-size="12" font-weight="700">Thao tác CRUD</text>
+    <line x1="16" y1="234" x2="652" y2="234" stroke="#cbd5e1"/>
+    <line x1="16" y1="276" x2="652" y2="276" stroke="#cbd5e1"/>
+    <line x1="16" y1="318" x2="652" y2="318" stroke="#cbd5e1"/>
+    <rect x="536" y="206" width="46" height="20" rx="4" fill="#cbd5e1"/><rect x="590" y="206" width="46" height="20" rx="4" fill="#94a3b8"/>
+    <rect x="536" y="248" width="46" height="20" rx="4" fill="#cbd5e1"/><rect x="590" y="248" width="46" height="20" rx="4" fill="#94a3b8"/>
+    <rect x="536" y="290" width="46" height="20" rx="4" fill="#cbd5e1"/><rect x="590" y="290" width="46" height="20" rx="4" fill="#94a3b8"/>
+    <rect x="536" y="332" width="46" height="20" rx="4" fill="#cbd5e1"/><rect x="590" y="332" width="46" height="20" rx="4" fill="#94a3b8"/>
+  </g>
+</svg>
