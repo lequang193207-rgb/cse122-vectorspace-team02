@@ -464,7 +464,7 @@ textarea {
   overflow: hidden;
   border-radius: var(--radius-xl);
   padding: 46px 40px;
-  background: linear-gradient(90deg, rgba(4, 12, 29, .90), rgba(7, 16, 34, .30)), url('../assets/lab.webp') right center / cover no-repeat, linear-gradient(135deg, #0d2940, #171e38);
+  background: linear-gradient(90deg, rgba(4, 12, 29, .90), rgba(7, 16, 34, .30)), url('../assets/images/lab.webp') right center / cover no-repeat, linear-gradient(135deg, #0d2940, #171e38);
   border: 1px solid rgba(255, 255, 255, 0.18);
   box-shadow: var(--shadow-lg);
   margin-bottom: 32px;
@@ -567,23 +567,23 @@ textarea {
 }
 
 .catalog-art {
-  --title-art: url('../assets/lab.webp');
+  --title-art: url('../assets/images/lab.webp');
   --title-fallback: linear-gradient(135deg, #112336, #153c55);
   min-height: 150px;
 }
 
 .role-student {
-  --title-art: url('../assets/student.webp');
+  --title-art: url('../assets/images/student.webp');
   --title-fallback: linear-gradient(135deg, #0c1d2c, #14443f);
 }
 
 .role-teacher {
-  --title-art: url('../assets/teacher.webp');
+  --title-art: url('../assets/images/teacher.webp');
   --title-fallback: linear-gradient(135deg, #0c1a2e, #1d3860);
 }
 
 .role-admin {
-  --title-art: url('../assets/admin.webp');
+  --title-art: url('../assets/images/admin.webp');
   --title-fallback: linear-gradient(135deg, #151728, #372654);
 }
 
@@ -595,13 +595,13 @@ textarea {
 
 .role-art > :first-child { min-width: 0; }
 
-[data-topic="vectors"] { --chapter-art: url('../assets/vectors.svg'); --chapter-accent: #62ddff; }
-[data-topic="matrices"] { --chapter-art: url('../assets/matrices.svg'); --chapter-accent: #9cafff; }
-[data-topic="determinants"] { --chapter-art: url('../assets/determinants.svg'); --chapter-accent: #ffbe78; }
-[data-topic="linear-systems"] { --chapter-art: url('../assets/linear-systems.svg'); --chapter-accent: #82e3f4; }
-[data-topic="subspaces"] { --chapter-art: url('../assets/subspaces.svg'); --chapter-accent: #77e9a4; }
-[data-topic="linear-maps"] { --chapter-art: url('../assets/linear-maps.svg'); --chapter-accent: #f695d5; }
-[data-topic="eigenvalues"] { --chapter-art: url('../assets/eigenvalues.svg'); --chapter-accent: #c7a4ff; }
+[data-topic="vectors"] { --chapter-art: url('../assets/icons/vectors.svg'); --chapter-accent: #62ddff; }
+[data-topic="matrices"] { --chapter-art: url('../assets/icons/matrices.svg'); --chapter-accent: #9cafff; }
+[data-topic="determinants"] { --chapter-art: url('../assets/icons/determinants.svg'); --chapter-accent: #ffbe78; }
+[data-topic="linear-systems"] { --chapter-art: url('../assets/icons/linear-systems.svg'); --chapter-accent: #82e3f4; }
+[data-topic="subspaces"] { --chapter-art: url('../assets/icons/subspaces.svg'); --chapter-accent: #77e9a4; }
+[data-topic="linear-maps"] { --chapter-art: url('../assets/icons/linear-maps.svg'); --chapter-accent: #f695d5; }
+[data-topic="eigenvalues"] { --chapter-art: url('../assets/icons/eigenvalues.svg'); --chapter-accent: #c7a4ff; }
 
 .topic-portal-card[data-topic]::before {
   content: '';
@@ -1450,7 +1450,7 @@ textarea {
 .login-art {
   align-items: start;
   padding: clamp(24px, 4vw, 56px) clamp(12px, 3vw, 28px) 48px;
-  background: radial-gradient(ellipse at 50% 35%, rgba(133, 164, 207, .26), transparent 67%), linear-gradient(90deg, rgba(8, 17, 33, .89), rgba(8, 17, 33, .72)), url('../assets/login.webp') center / cover no-repeat, #0b1526;
+  background: radial-gradient(ellipse at 50% 35%, rgba(133, 164, 207, .26), transparent 67%), linear-gradient(90deg, rgba(8, 17, 33, .89), rgba(8, 17, 33, .72)), url('../assets/images/login.webp') center / cover no-repeat, #0b1526;
 }
 
 .login-art .auth-card {
@@ -1546,9 +1546,9 @@ body:has(.login-account) .login-art .auth-card {
   background: var(--role-icon) center / contain no-repeat;
 }
 
-.login-art [data-demo-role="student"] { --role-icon: url('../assets/role-student.svg'); }
-.login-art [data-demo-role="teacher"] { --role-icon: url('../assets/role-teacher.svg'); }
-.login-art [data-demo-role="admin"] { --role-icon: url('../assets/role-admin.svg'); }
+.login-art [data-demo-role="student"] { --role-icon: url('../assets/icons/role-student.svg'); }
+.login-art [data-demo-role="teacher"] { --role-icon: url('../assets/icons/role-teacher.svg'); }
+.login-art [data-demo-role="admin"] { --role-icon: url('../assets/icons/role-admin.svg'); }
 
 .quick-login-btn:hover {
   background: rgba(16, 185, 129, 0.24);
