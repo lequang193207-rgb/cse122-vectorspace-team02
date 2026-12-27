@@ -8,7 +8,6 @@ Hệ thống hỗ trợ giảng dạy và học tập môn **Đại số tuyến
 - **Đề cương dự án:** https://vietcodedi.id.vn/projects/topics/2?class=46
 - **Bảng kiểm kê màn hình:** [docs/screen-list.md](docs/screen-list.md)
 - **Phân công nhóm:** [docs/team-assignment.md](docs/team-assignment.md)
-- **Tài liệu đề cương nội bộ:** [docs/project-proposal.md](docs/project-proposal.md)
 - **Báo cáo sử dụng AI:** [docs/ai-usage-report.md](docs/ai-usage-report.md)
 
 ## Giới thiệu
