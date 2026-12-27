@@ -1,6 +1,8 @@
 # Đề cương dự án — VectorSpace (BTL-02)
 
 - **Tên đề tài:** BTL-02 — VectorSpace: Hệ thống hỗ trợ giảng dạy và học tập môn Đại số tuyến tính
+- **Trang đề cương LMS:** https://vietcodedi.id.vn/projects/topics/2?class=46
+- **Thiết kế Figma:** https://www.figma.com/design/k9Ep13w8Oi6IBeO4QEmFP7/VectorSpace-3D-%E2%80%94-BTL-02-Design?node-id=0-1
 - **Học phần:** CSE122
 - **Nhóm:** Nhóm 02 — Team 02
 - **Thành viên:** Vũ Thành Đạt (SV1), Dương Đức Phong (SV2), Nguyễn Đăng Đức Khiêm (SV3)

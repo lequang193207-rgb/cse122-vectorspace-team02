@@ -1,11 +1,14 @@
 # VectorSpace — Phòng Lab Đại số Tuyến tính 3D
 
-Hệ thống hỗ trợ giảng dạy và học tập môn **Đại số tuyến tính** (CSE122 — BTL-02), **Nhóm 02** (Team 02).
+> **Đề tài:** BTL-02 · **Nhóm 02 (Team 02)** · **Học phần:** Phát triển Ứng dụng Web Cơ bản (CSE122)  
+> **Demo trực tuyến:** https://vectorspace-3d-j8z5skfywac.qoder.website  
+> **Thiết kế Figma:** https://www.figma.com/design/k9Ep13w8Oi6IBeO4QEmFP7/VectorSpace-3D-%E2%80%94-BTL-02-Design?node-id=0-1  
+> **Bảng Thiết kế & Demo (Pre-Code):** [design/mockup-board.html](design/mockup-board.html) · [design/mockups/README.md](design/mockups/README.md)  
+> **Đề cương dự án:** https://vietcodedi.id.vn/projects/topics/2?class=46
 
-- **Demo trực tuyến:** https://vectorspace-3d-j8z5skfywac.qoder.website
 - **Bảng kiểm kê màn hình:** [docs/screen-list.md](docs/screen-list.md)
 - **Phân công nhóm:** [docs/team-assignment.md](docs/team-assignment.md)
-- **Đề cương dự án:** [docs/project-proposal.md](docs/project-proposal.md)
+- **Tài liệu đề cương nội bộ:** [docs/project-proposal.md](docs/project-proposal.md)
 - **Báo cáo sử dụng AI:** [docs/ai-usage-report.md](docs/ai-usage-report.md)
 
 ## Giới thiệu
@@ -54,16 +57,22 @@ project-root/
 │   ├── team-assignment.md      # phân công công việc
 │   └── ai-usage-report.md      # báo cáo sử dụng AI
 ├── design/
-│   ├── figma-link.txt          # liên kết bản mô phỏng thiết kế
-│   └── mockups/                # danh mục mockup từng màn hình
-├── pages/                      # các màn hình (mỗi màn hình một tệp HTML)
-├── assets/                     # ảnh minh hoạ, biểu tượng SVG và đề tự luyện PDF
-├── css/                        # style.css, responsive.css, visitor-learning.css
+│   ├── figma-link.txt          # liên kết bản thiết kế Figma công khai
+│   ├── mockup-board.html       # bảng thiết kế & demo tương tác trước khi code
+│   └── mockups/                # 4 tệp SVG (sitemap, wireframe, mockup, UI kit & states)
+├── pages/                      # các màn hình (mỗi màn hình một tệp HTML, kể cả player.html)
+├── assets/
+│   ├── images/                 # ảnh minh hoạ (.webp)
+│   ├── icons/                  # biểu tượng 7 chuyên đề & 3 vai trò (.svg)
+│   └── data/                   # đề tự luyện PDF
+├── css/                        # style.css, responsive.css, visitor-learning.css, player.css
 ├── js/
 │   ├── api.js                  # mock API đọc db.json
 │   ├── main.js                 # khung dùng chung: header, footer, điều hướng, tiện ích
 │   ├── lectures-data.js        # học liệu bài giảng mẫu
-│   └── modules/                # auth, visitor, student, teacher, admin, ...
+│   ├── lecture-exercises.js    # bài tập ôn tập theo bài giảng
+│   ├── player.js               # trình phát nhạc YouTube
+│   └── modules/                # auth, visitor, student, teacher, admin, review-sets, ...
 ├── db.json                     # dữ liệu mẫu (mock API)
 └── index.html                  # trang chủ (Khách)
 ```
