@@ -2,7 +2,7 @@
 
 Hệ thống hỗ trợ giảng dạy và học tập môn **Đại số tuyến tính** (CSE122 — BTL-02), **Nhóm 02** (Team 02).
 
-- **Demo trực tuyến:** https://github.com/lequang193207-rgb/cse122-vectorspace-team02
+- **Demo trực tuyến:** https://lequang193207-rgb.github.io/cse122-vectorspace-team02/
 - **Thiết kế Figma:** https://www.figma.com/design/k9Ep13w8Oi6IBeO4QEmFP7/VectorSpace-3D-%E2%80%94-BTL-02-Design?node-id=0-1
 - **Đề cương dự án:** https://vietcodedi.id.vn/projects/topics/2?class=46
 - **Bảng kiểm kê màn hình:** [docs/screen-list.md](docs/screen-list.md)
@@ -16,7 +16,7 @@ VectorSpace biến 7 chuyên đề Đại số tuyến tính thành một phòng
 - **Tiết 1 — Phân tích & mô phỏng 3D:** xoay 360°, 3 góc máy nhanh, tua 3 pha biến đổi kèm vòng cung đo góc và phụ đề kỹ thuật.
 - **Tiết 2 — Thực hành & chấm điểm:** thực hành biến đổi bằng bảng ma trận, bấm giờ, checklist từng bước và lưu điểm thang 10.
 
-Hệ thống có 3 vai trò:
+Hệ thống phục vụ 4 nhóm người dùng (Khách và 3 vai trò đăng nhập):
 
 - **Khách:** xem trang chủ, danh mục 7 chuyên đề và gallery mô phỏng vector công khai.
 - **Sinh viên:** học bài kèm mô phỏng, luyện tập ma trận, làm đề kiểm tra, xem tiến độ và ôn bằng flashcards.
@@ -39,7 +39,7 @@ Mỗi chuyên đề có 2 mô phỏng 3D (tổng cộng **14 mô phỏng**), bà
 
 ## Công nghệ
 
-- **HTML5** ngữ nghĩa, **CSS3** thuần (`css/style.css`, `css/responsive.css`, `css/visitor-learning.css`).
+- **HTML5** ngữ nghĩa, **CSS3** thuần (`css/style.css`, `css/responsive.css`, `css/visitor-learning.css`, `css/player.css`).
 - **JavaScript** thuần (không cần bước build), **Three.js r128** (CDN cdnjs) cho mô phỏng 3D.
 - **Mock API:** `db.json` + `js/api.js` — đọc dữ liệu vào `localStorage` (khoá `vectorspace_public_demo_db_v1`), có bản dự phòng ngoại tuyến khi không tải được `db.json`.
 - Dữ liệu thực hành của luồng giảng viên (bài giảng, câu hỏi, bài tập, bài nộp) lưu trong `localStorage` (khoá `vectorspace_public_demo_workflows_v1`).
@@ -109,8 +109,8 @@ Khuyến nghị cách 1:
 
 - Đã kiểm tra liên kết nội bộ trong toàn bộ trang (297 liên kết, 0 liên kết hỏng).
 - Giao diện responsive với các breakpoint 1180px / 820px / 560px trong `css/responsive.css` (và các breakpoint bổ sung trong `css/style.css`).
-- Kiểm thử đa trình duyệt (Chrome, Firefox, Edge, Safari): _cập nhật kết quả trước khi nộp_.
-- Video OBS giảng giải của từng thành viên: _cập nhật liên kết trước khi nộp_.
+- Kiểm thử đa trình duyệt (Chrome, Edge, Firefox): đã kiểm tra hiển thị và điều hướng trên desktop (1440px) & mobile (390px) qua bản live GitHub Pages.
+- Bảng trình chiếu thiết kế & kiểm thử responsive: [design/mockup-board.html](https://lequang193207-rgb.github.io/cse122-vectorspace-team02/design/mockup-board.html).
 
 ## Giấy phép
 
