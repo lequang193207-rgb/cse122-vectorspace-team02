@@ -1,11 +1,11 @@
 # VectorSpace — Phòng Lab Đại số Tuyến tính 3D
 
-> **Đề tài:** BTL-02 · **Nhóm 02 (Team 02)** · **Học phần:** Phát triển Ứng dụng Web Cơ bản (CSE122)  
-> **Demo trực tuyến:** https://vectorspace-3d-j8z5skfywac.qoder.website  
-> **Thiết kế Figma:** https://www.figma.com/design/k9Ep13w8Oi6IBeO4QEmFP7/VectorSpace-3D-%E2%80%94-BTL-02-Design?node-id=0-1  
-> **Bảng Thiết kế & Demo (Pre-Code):** [design/mockup-board.html](design/mockup-board.html) · [design/mockups/README.md](design/mockups/README.md)  
-> **Đề cương dự án:** https://vietcodedi.id.vn/projects/topics/2?class=46
+Hệ thống hỗ trợ giảng dạy và học tập môn **Đại số tuyến tính** (CSE122 — BTL-02), **Nhóm 02** (Team 02).
 
+- **Demo trực tuyến:** https://github.com/lequang193207-rgb/cse122-vectorspace-team02
+- **Thiết kế Figma:** https://www.figma.com/design/k9Ep13w8Oi6IBeO4QEmFP7/VectorSpace-3D-%E2%80%94-BTL-02-Design?node-id=0-1
+- **Bảng Thiết kế & Demo (Pre-Code):** [design/mockup-board.html](design/mockup-board.html) · [design/mockups/README.md](design/mockups/README.md)
+- **Đề cương dự án:** https://vietcodedi.id.vn/projects/topics/2?class=46
 - **Bảng kiểm kê màn hình:** [docs/screen-list.md](docs/screen-list.md)
 - **Phân công nhóm:** [docs/team-assignment.md](docs/team-assignment.md)
 - **Tài liệu đề cương nội bộ:** [docs/project-proposal.md](docs/project-proposal.md)
