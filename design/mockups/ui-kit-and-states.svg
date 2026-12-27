@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <rect width="1440" height="860" fill="#07111a"/>
+
+  <!-- Header -->
+  <rect x="36" y="24" width="1368" height="64" rx="16" fill="#0d1b28" stroke="#1e3a5f"/>
+  <text x="64" y="52" fill="#34d399" font-size="12" font-weight="700" letter-spacing="1.2">VECTORSPACE 3D · COMPONENT GUIDE &amp; UI STATES</text>
+  <text x="64" y="75" fill="#ffffff" font-size="20" font-weight="700">7. Hướng dẫn thành phần tối thiểu (UI Kit) &amp; 8. Trạng thái Tải / Rỗng / Lỗi</text>
+
+  <!-- PART 7: COMPONENT GUIDE -->
+  <text x="40" y="124" fill="#e2e8f0" font-size="15" font-weight="700">A. HƯỚNG DẪN THÀNH PHẦN TỐI THIỂU (TOKENS · TYPOGRAPHY · BUTTONS · BADGES · INPUTS)</text>
+
+  <!-- Color Tokens -->
+  <rect x="36" y="140" width="440" height="260" rx="16" fill="#0d1b28" stroke="#1e3a5f"/>
+  <text x="58" y="170" fill="#ffffff" font-size="14" font-weight="700">1. Hệ màu chuẩn (css/style.css)</text>
+  <rect x="58" y="188" width="84" height="52" rx="10" fill="#07111a" stroke="#334155"/><text x="100" y="256" text-anchor="middle" fill="#cbd5e1" font-size="10">#07111a</text>
+  <rect x="158" y="188" width="84" height="52" rx="10" fill="#10b981"/><text x="200" y="256" text-anchor="middle" fill="#6ee7b7" font-size="10">#10b981</text>
+  <rect x="258" y="188" width="84" height="52" rx="10" fill="#0284c7"/><text x="300" y="256" text-anchor="middle" fill="#7dd3fc" font-size="10">#0284c7</text>
+  <rect x="358" y="188" width="84" height="52" rx="10" fill="#f59e0b"/><text x="400" y="256" text-anchor="middle" fill="#fde68a" font-size="10">#f59e0b</text>
+  <rect x="58" y="280" width="84" height="52" rx="10" fill="#22c55e"/><text x="100" y="348" text-anchor="middle" fill="#86efac" font-size="10">#22c55e</text>
+  <rect x="158" y="280" width="84" height="52" rx="10" fill="#ef4444"/><text x="200" y="348" text-anchor="middle" fill="#fca5a5" font-size="10">#ef4444</text>
+  <rect x="258" y="280" width="84" height="52" rx="10" fill="#e2e8f0"/><text x="300" y="348" text-anchor="middle" fill="#e2e8f0" font-size="10">#e2e8f0</text>
+  <rect x="358" y="280" width="84" height="52" rx="10" fill="#34d399"/><text x="400" y="348" text-anchor="middle" fill="#6ee7b7" font-size="10">#34d399</text>
+  <text x="58" y="382" fill="#94a3b8" font-size="11">Radius: sm 10px · md 16px · lg 24px · xl 30px</text>
+
+  <!-- Typography & Badges -->
+  <rect x="496" y="140" width="444" height="260" rx="16" fill="#0d1b28" stroke="#1e3a5f"/>
+  <text x="518" y="170" fill="#ffffff" font-size="14" font-weight="700">2. Typography &amp; Badges</text>
+  <text x="518" y="206" fill="#ffffff" font-size="22" font-weight="800">Lexend — Heading H1 (28–42px)</text>
+  <text x="518" y="234" fill="#e2e8f0" font-size="16" font-weight="700">Lexend — Section Title H2 (20–24px)</text>
+  <text x="518" y="260" fill="#cbd5e1" font-size="13">Be Vietnam Pro — Body text (14–16px, line-height 1.6)</text>
+  <text x="518" y="284" fill="#94a3b8" font-size="11">Be Vietnam Pro — Caption / Metadata (12px)</text>
+  <!-- Badges -->
+  <rect x="518" y="310" width="94" height="26" rx="13" fill="rgba(52,211,153,0.2)" stroke="#34d399"/><text x="565" y="327" text-anchor="middle" fill="#6ee7b7" font-size="11" font-weight="700">Mặc định</text>
+  <rect x="624" y="310" width="96" height="26" rx="13" fill="rgba(34,197,94,0.2)" stroke="#22c55e"/><text x="672" y="327" text-anchor="middle" fill="#86efac" font-size="11" font-weight="700">Hoàn thành</text>
+  <rect x="732" y="310" width="90" height="26" rx="13" fill="rgba(245,158,11,0.2)" stroke="#f59e0b"/><text x="777" y="327" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">Chờ duyệt</text>
+  <rect x="834" y="310" width="84" height="26" rx="13" fill="rgba(239,68,68,0.2)" stroke="#ef4444"/><text x="876" y="327" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">Cảnh báo</text>
+
+  <!-- Buttons & Inputs -->
+  <rect x="960" y="140" width="444" height="260" rx="16" fill="#0d1b28" stroke="#1e3a5f"/>
+  <text x="982" y="170" fill="#ffffff" font-size="14" font-weight="700">3. Buttons &amp; Form Controls</text>
+  <rect x="982" y="188" width="126" height="36" rx="10" fill="#10b981"/><text x="1045" y="211" text-anchor="middle" fill="#042f2e" font-size="12" font-weight="700">.btn-primary</text>
+  <rect x="1120" y="188" width="126" height="36" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)"/><text x="1183" y="211" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600">.btn-glass</text>
+  <rect x="1258" y="188" width="124" height="36" rx="10" fill="rgba(239,68,68,0.2)" stroke="#ef4444"/><text x="1320" y="211" text-anchor="middle" fill="#fca5a5" font-size="12" font-weight="600">.btn-danger</text>
+  <!-- Input default & focus -->
+  <text x="982" y="256" fill="#cbd5e1" font-size="11">Input chuẩn &amp; Input lỗi (validation)</text>
+  <rect x="982" y="266" width="400" height="38" rx="10" fill="#07111a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="996" y="290" fill="#e2e8f0" font-size="12">Nhập tọa độ vector u = (2, 1, 0)...</text>
+  <rect x="982" y="316" width="400" height="38" rx="10" fill="#07111a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="996" y="340" fill="#fca5a5" font-size="12">Giá trị ma trận không hợp lệ — cần nhập số thực</text>
+  <text x="982" y="376" fill="#94a3b8" font-size="11">Focus ring: 2px solid #34d399 · Hover elevation: translateY(-2px)</text>
+
+  <!-- PART 8: UI STATES -->
+  <text x="40" y="446" fill="#e2e8f0" font-size="15" font-weight="700">B. TRẠNG THÁI GIAO DIỆN (LOADING · EMPTY · ERROR STATES)</text>
+
+  <!-- State 1: Loading -->
+  <rect x="36" y="464" width="440" height="356" rx="16" fill="#0d1b28" stroke="#38bdf8"/>
+  <rect x="36" y="464" width="440" height="42" rx="16" fill="#0c4a6e"/>
+  <text x="58" y="490" fill="#bae6fd" font-size="13" font-weight="700">1. TRẠNG THÁI ĐANG TẢI (LOADING / SKELETON)</text>
+  <rect x="60" y="528" width="160" height="18" rx="9" fill="#1e3a5f"/>
+  <rect x="60" y="560" width="392" height="92" rx="12" fill="#132538" stroke="#1e3a5f"/>
+  <rect x="78" y="578" width="140" height="14" rx="7" fill="#1e3a5f"/>
+  <rect x="78" y="602" width="320" height="12" rx="6" fill="#1e3a5f"/>
+  <rect x="78" y="622" width="240" height="12" rx="6" fill="#1e3a5f"/>
+  <rect x="60" y="668" width="188" height="72" rx="12" fill="#132538" stroke="#1e3a5f"/>
+  <rect x="264" y="668" width="188" height="72" rx="12" fill="#132538" stroke="#1e3a5f"/>
+  <text x="256" y="782" text-anchor="middle" fill="#7dd3fc" font-size="12">Đang tải dữ liệu db.json &amp; khởi tạo sân khấu 3D...</text>
+  <text x="256" y="802" text-anchor="middle" fill="#94a3b8" font-size="11">Khóa nút gửi (disabled) chống nhấn đúp khi lưu</text>
+
+  <!-- State 2: Empty -->
+  <rect x="496" y="464" width="444" height="356" rx="16" fill="#0d1b28" stroke="#f59e0b"/>
+  <rect x="496" y="464" width="444" height="42" rx="16" fill="#78350f"/>
+  <text x="518" y="490" fill="#fde68a" font-size="13" font-weight="700">2. TRẠNG THÁI RỖNG (EMPTY STATE CÓ CTA)</text>
+  <circle cx="718" cy="584" r="40" fill="#132538" stroke="#f59e0b" stroke-dasharray="5 4"/>
+  <text x="718" y="592" text-anchor="middle" fill="#fbbf24" font-size="24" font-weight="700">∅</text>
+  <text x="718" y="654" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">Chưa có bài nộp hoặc kết quả phù hợp</text>
+  <text x="718" y="680" text-anchor="middle" fill="#cbd5e1" font-size="12">Thử xóa bộ lọc chuyên đề hoặc tạo bài thực hành mới</text>
+  <text x="718" y="698" text-anchor="middle" fill="#cbd5e1" font-size="12">để bắt đầu ghi nhận tiến độ học tập.</text>
+  <rect x="618" y="724" width="200" height="38" rx="10" fill="#10b981"/>
+  <text x="718" y="748" text-anchor="middle" fill="#042f2e" font-size="12" font-weight="700">+ Bắt đầu luyện tập ngay</text>
+  <text x="718" y="796" text-anchor="middle" fill="#94a3b8" font-size="11">Áp dụng cho: Bảng điểm, Danh sách phát, Bộ lọc Admin/GV</text>
+
+  <!-- State 3: Error -->
+  <rect x="960" y="464" width="444" height="356" rx="16" fill="#0d1b28" stroke="#ef4444"/>
+  <rect x="960" y="464" width="444" height="42" rx="16" fill="#7f1d1d"/>
+  <text x="982" y="490" fill="#fecaca" font-size="13" font-weight="700">3. TRẠNG THÁI LỖI (ERROR &amp; FALLBACK)</text>
+  <circle cx="1182" cy="584" r="40" fill="rgba(239,68,68,0.16)" stroke="#ef4444" stroke-width="2"/>
+  <text x="1182" y="593" text-anchor="middle" fill="#f87171" font-size="26" font-weight="800">!</text>
+  <text x="1182" y="654" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">Không tải được dữ liệu chuyên đề</text>
+  <text x="1182" y="680" text-anchor="middle" fill="#fca5a5" font-size="12">Không đọc được db.json hoặc bị chặn CORS (file://).</text>
+  <text x="1182" y="698" text-anchor="middle" fill="#cbd5e1" font-size="12">Hệ thống hỗ trợ thử lại hoặc quay về trang chủ / trang 403, 404.</text>
+  <rect x="1044" y="724" width="130" height="38" rx="10" fill="#ef4444"/>
+  <text x="1109" y="748" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">↻ Thử tải lại</text>
+  <rect x="1188" y="724" width="136" height="38" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)"/>
+  <text x="1256" y="748" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600">← Về khóa học</text>
+  <text x="1182" y="796" text-anchor="middle" fill="#94a3b8" font-size="11">Có sẵn trang lỗi riêng: pages/403.html &amp; pages/404.html</text>
+</svg>

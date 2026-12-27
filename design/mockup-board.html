@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VectorSpace 3D — Bảng Thiết Kế &amp; Bản Demo Trước Khi Code (Figma Board)</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <style>
+    .board-wrap { max-width: 1380px; margin: 0 auto; padding: 28px 20px 80px; }
+    .board-top { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 24px 28px; border-radius: 22px; background: linear-gradient(135deg, rgba(6,78,59,.88), rgba(13,27,40,.94)); border: 1px solid rgba(52,211,153,.35); margin-bottom: 22px; }
+    .board-nav { position: sticky; top: 10px; z-index: 30; display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 14px; border-radius: 16px; background: rgba(6,14,26,.92); border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(12px); margin-bottom: 28px; }
+    .board-nav a { color: #cbd5e1; text-decoration: none; font-size: 0.85rem; font-weight: 600; padding: 7px 12px; border-radius: 10px; border: 1px solid transparent; transition: .18s; }
+    .board-nav a:hover { color: #6ee7b7; border-color: rgba(52,211,153,.4); background: rgba(16,185,129,.12); }
+    .board-section { margin-bottom: 42px; padding: 24px; border-radius: 20px; background: rgba(13,27,40,.84); border: 1px solid rgba(255,255,255,.12); }
+    .board-section h2 { font-size: 1.35rem; margin-bottom: 6px; color: #fff; }
+    .board-desc { color: #94a3b8; font-size: 0.92rem; margin-bottom: 18px; }
+    .svg-frame { width: 100%; border-radius: 14px; border: 1px solid rgba(255,255,255,.14); background: #07111a; overflow: hidden; }
+    .svg-frame img { display: block; width: 100%; height: auto; }
+    .inv-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    .inv-table th, .inv-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .inv-table th { color: #6ee7b7; background: rgba(6,78,59,.35); font-weight: 700; }
+    .inv-table tr:hover td { background: rgba(255,255,255,.03); }
+    .role-pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.76rem; font-weight: 700; }
+    .role-sv1 { background: rgba(16,185,129,.2); color: #6ee7b7; border: 1px solid rgba(52,211,153,.4); }
+    .role-sv2 { background: rgba(2,132,199,.22); color: #7dd3fc; border: 1px solid rgba(56,189,248,.4); }
+    .role-sv3 { background: rgba(245,158,11,.2); color: #fde68a; border: 1px solid rgba(245,158,11,.45); }
+    .demo-toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+    .demo-stage { display: flex; justify-content: center; background: #040911; border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 18px; overflow-x: auto; }
+    .demo-iframe { height: 640px; border: 2px solid #34d399; border-radius: 14px; background: #07111a; transition: width .25s ease; }
+    .state-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+    .state-box { padding: 20px; border-radius: 16px; background: #07111a; border: 1px solid rgba(255,255,255,.14); }
+    .shimmer { height: 14px; border-radius: 8px; background: linear-gradient(90deg, #132538 25%, #1e3a5f 50%, #132538 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; margin-bottom: 10px; }
+    @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+    .swatch-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+    .swatch { width: 112px; padding: 10px; border-radius: 12px; background: #07111a; border: 1px solid rgba(255,255,255,.14); font-size: 0.78rem; text-align: center; }
+    .swatch-dot { height: 42px; border-radius: 8px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <main class="board-wrap">
+    <section class="board-top">
+      <div>
+        <span class="badge">CSE122 · BTL-02 · Nhóm 02 · Pre-Code Design &amp; Live Demo Board</span>
+        <h1 style="margin:10px 0 6px;font-size:1.85rem;">VectorSpace 3D — Hồ sơ Thiết kế Figma &amp; Bản Demo Tương tác</h1>
+        <p class="text-soft" style="max-width:760px;">Tổng hợp đủ 8 hạng mục thiết kế trước khi code: Sơ đồ trang, Luồng người dùng, Bảng kiểm kê màn hình, Wireframe, Mockup Desktop, Bản Responsive, Hướng dẫn thành phần tối thiểu và Trạng thái Tải/Rỗng/Lỗi.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn btn-primary" href="../index.html">Mở Bản Demo Live →</a>
+        <a class="btn btn-glass" href="figma-link.txt" target="_blank">Xem figma-link.txt</a>
+      </div>
+    </section>
+
+    <nav class="board-nav" aria-label="Điều hướng hồ sơ thiết kế">
+      <a href="#sec-sitemap">1. Sơ đồ trang</a>
+      <a href="#sec-flows">2. Luồng người dùng</a>
+      <a href="#sec-inventory">3. Bảng kiểm kê màn hình</a>
+      <a href="#sec-wireframe">4. Wireframe</a>
+      <a href="#sec-mockup">5. Mockup Desktop &amp; 6. Responsive</a>
+      <a href="#sec-live-demo">Bản Demo Trực tiếp</a>
+      <a href="#sec-uikit">7. Thành phần tối thiểu</a>
+      <a href="#sec-states">8. Trạng thái Tải/Rỗng/Lỗi</a>
+    </nav>
+
+    <!-- 1 & 2 -->
+    <section id="sec-sitemap" class="board-section">
+      <h2>1. Sơ đồ trang (Sitemap) &amp; 2. Luồng người dùng (User Flows)</h2>
+      <p class="board-desc">Cấu trúc phân nhánh theo 3 vai trò (Khách/Sinh viên · Giảng viên · Quản trị viên) và 3 luồng tác nghiệp chính. Tệp vector gốc: <code>design/mockups/sitemap-and-flows.svg</code> (có thể kéo thẳng vào Figma).</p>
+      <div class="svg-frame" id="sec-flows">
+        <img src="mockups/sitemap-and-flows.svg" alt="Sơ đồ trang và luồng người dùng VectorSpace 3D">
+      </div>
+    </section>
+
+    <!-- 3 -->
+    <section id="sec-inventory" class="board-section">
+      <h2>3. Bảng kiểm kê màn hình (Screen Inventory — 15 màn hình vai trò)</h2>
+      <p class="board-desc">Đối chiếu trực tiếp phân công SV1, SV2, SV3 với tệp nguồn thực tế và quyền CRUD. Bấm vào tên tệp để mở thẳng trang demo.</p>
+      <div class="demo-toolbar">
+        <button class="btn btn-primary btn-sm" type="button" data-filter="all">Tất cả (15)</button>
+        <button class="btn btn-glass btn-sm" type="button" data-filter="SV1">SV1 — Khách &amp; Sinh viên (8)</button>
+        <button class="btn btn-glass btn-sm" type="button" data-filter="SV2">SV2 — Giảng viên (4)</button>
+        <button class="btn btn-glass btn-sm" type="button" data-filter="SV3">SV3 — Quản trị viên (3)</button>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="inv-table" id="inventory-table">
+          <thead>
+            <tr>
+              <th>Vai trò</th>
+              <th>Nhóm chức năng</th>
+              <th>Màn hình</th>
+              <th>Tệp Demo</th>
+              <th>CRUD</th>
+              <th>Phụ trách</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-owner="SV1"><td>Khách</td><td>Giới thiệu khóa</td><td>Trang chủ</td><td><a href="../index.html">index.html</a></td><td>R</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV1"><td>Khách</td><td>Thông tin khóa &amp; đăng ký</td><td>Trang khóa học</td><td><a href="../pages/courses.html">pages/courses.html</a></td><td>R/C</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV1"><td>Khách</td><td>Xem học liệu mẫu 3D</td><td>Gallery Vector</td><td><a href="../pages/vector-visual.html">pages/vector-visual.html</a></td><td>R</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV1"><td>Sinh viên</td><td>Học bài trực quan</td><td>Học bài</td><td><a href="../pages/lesson-view.html">pages/lesson-view.html</a></td><td>R</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV1"><td>Sinh viên</td><td>Luyện tập ma trận</td><td>Làm bài tập</td><td><a href="../pages/matrix-practice.html">pages/matrix-practice.html</a></td><td>R/C/U</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV1"><td>Sinh viên</td><td>Kiểm tra kiến thức</td><td>Làm đề kiểm tra</td><td><a href="../pages/exam-taking.html">pages/exam-taking.html</a></td><td>R/C</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV1"><td>Sinh viên</td><td>Theo dõi tiến độ</td><td>Bảng điểm của tôi</td><td><a href="../pages/my-progress.html">pages/my-progress.html</a></td><td>R</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV1"><td>Sinh viên</td><td>Ôn tập nhanh</td><td>Flashcard</td><td><a href="../pages/flashcards.html">pages/flashcards.html</a></td><td>R</td><td><span class="role-pill role-sv1">SV1</span></td></tr>
+            <tr data-owner="SV2"><td>Giảng viên</td><td>Dựng học liệu</td><td>Soạn bài giảng</td><td><a href="../pages/lesson-editor.html">pages/lesson-editor.html</a></td><td>C/R/U/D</td><td><span class="role-pill role-sv2">SV2</span></td></tr>
+            <tr data-owner="SV2"><td>Giảng viên</td><td>Giao bài / đề</td><td>Quản lý bài tập &amp; đề</td><td><a href="../pages/assignment-manager.html">pages/assignment-manager.html</a></td><td>C/R/U/D</td><td><span class="role-pill role-sv2">SV2</span></td></tr>
+            <tr data-owner="SV2"><td>Giảng viên</td><td>Chấm &amp; phản hồi</td><td>Chấm bài</td><td><a href="../pages/grading.html">pages/grading.html</a></td><td>R/U</td><td><span class="role-pill role-sv2">SV2</span></td></tr>
+            <tr data-owner="SV2"><td>Giảng viên</td><td>Xem thống kê lớp</td><td>Thống kê lớp học</td><td><a href="../pages/class-stats.html">pages/class-stats.html</a></td><td>R</td><td><span class="role-pill role-sv2">SV2</span></td></tr>
+            <tr data-owner="SV3"><td>Quản trị viên</td><td>Quản lý tài khoản</td><td>Quản lý tài khoản</td><td><a href="../pages/admin-users.html">pages/admin-users.html</a></td><td>C/R/U/D</td><td><span class="role-pill role-sv3">SV3</span></td></tr>
+            <tr data-owner="SV3"><td>Quản trị viên</td><td>Quản lý khóa / chương</td><td>Quản lý khóa học</td><td><a href="../pages/admin-courses.html">pages/admin-courses.html</a></td><td>C/R/U/D</td><td><span class="role-pill role-sv3">SV3</span></td></tr>
+            <tr data-owner="SV3"><td>Quản trị viên</td><td>Cấu hình &amp; báo cáo</td><td>Bảng điều khiển admin</td><td><a href="../pages/admin-dashboard.html">pages/admin-dashboard.html</a></td><td>R/U</td><td><span class="role-pill role-sv3">SV3</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section id="sec-wireframe" class="board-section">
+      <h2>4. Wireframe (Low-Fidelity)</h2>
+      <p class="board-desc">Khung dây bố cục trước khi tô màu cho 4 nhóm màn hình đại diện: Trang chủ, Gallery 3D, Luyện ma trận và Bảng quản trị CRUD. Tệp gốc: <code>design/mockups/wireframes-desktop.svg</code>.</p>
+      <div class="svg-frame">
+        <img src="mockups/wireframes-desktop.svg" alt="Wireframe các màn hình VectorSpace 3D">
+      </div>
+    </section>
+
+    <!-- 5 & 6 -->
+    <section id="sec-mockup" class="board-section">
+      <h2>5. Mockup Desktop (1440px) &amp; 6. Bản Responsive (390px)</h2>
+      <p class="board-desc">Bản hoàn thiện trực quan theo hệ màu tối VectorSpace (<code>#07111a</code>, <code>#10b981</code>, <code>#34d399</code>) kèm bố cục mobile 1 cột và menu ngăn kéo. Tệp gốc: <code>design/mockups/mockup-desktop-mobile.svg</code>.</p>
+      <div class="svg-frame">
+        <img src="mockups/mockup-desktop-mobile.svg" alt="Mockup Desktop và Mobile Responsive VectorSpace 3D">
+      </div>
+    </section>
+
+    <!-- Interactive Live Demo Frame -->
+    <section id="sec-live-demo" class="board-section">
+      <h2>Bản Demo Tương tác (Chuyển màn hình &amp; kích thước Desktop / Tablet / Mobile)</h2>
+      <p class="board-desc">Kiểm thử trực tiếp giao diện thực tế và tính đáp ứng Responsive ngay trên bảng thiết kế.</p>
+      <div class="demo-toolbar">
+        <select id="demo-page-select" class="input" style="max-width:260px;">
+          <option value="../index.html">Trang chủ (index.html)</option>
+          <option value="../pages/courses.html">Trang khóa học (courses.html)</option>
+          <option value="../pages/vector-visual.html?topic=vectors">Gallery 3D (vector-visual.html)</option>
+          <option value="../pages/matrix-practice.html">Luyện ma trận (matrix-practice.html)</option>
+          <option value="../pages/flashcards.html">Flashcard (flashcards.html)</option>
+          <option value="../pages/login.html">Đăng nhập 3 vai trò (login.html)</option>
+          <option value="../pages/admin-dashboard.html">Admin Dashboard (admin-dashboard.html)</option>
+        </select>
+        <button class="btn btn-primary btn-sm" type="button" data-width="100%">Desktop (1440px)</button>
+        <button class="btn btn-glass btn-sm" type="button" data-width="768px">Tablet (768px)</button>
+        <button class="btn btn-glass btn-sm" type="button" data-width="390px">Mobile (390px)</button>
+      </div>
+      <div class="demo-stage">
+        <iframe id="live-demo-frame" class="demo-iframe" style="width:100%;" src="../index.html" title="VectorSpace Live Demo"></iframe>
+      </div>
+    </section>
+
+    <!-- 7 & 8 -->
+    <section id="sec-uikit" class="board-section">
+      <h2>7. Hướng dẫn thành phần tối thiểu (UI Kit) &amp; 8. Trạng thái Tải / Rỗng / Lỗi</h2>
+      <p class="board-desc">Tệp vector chuẩn hóa cho Figma: <code>design/mockups/ui-kit-and-states.svg</code>, kèm mẫu thành phần HTML/CSS tương tác trực tiếp bên dưới.</p>
+      <div class="svg-frame" style="margin-bottom:20px;">
+        <img src="mockups/ui-kit-and-states.svg" alt="UI Kit và các trạng thái Loading Empty Error">
+      </div>
+
+      <h3 style="margin:18px 0 10px;">Bảng màu &amp; Thành phần sống (Live CSS Tokens)</h3>
+      <div class="swatch-row">
+        <div class="swatch"><div class="swatch-dot" style="background:#07111a;border:1px solid #334155;"></div>--bg-base<br>#07111a</div>
+        <div class="swatch"><div class="swatch-dot" style="background:#10b981;"></div>--brand-primary<br>#10b981</div>
+        <div class="swatch"><div class="swatch-dot" style="background:#34d399;"></div>--world-accent<br>#34d399</div>
+        <div class="swatch"><div class="swatch-dot" style="background:#0284c7;"></div>--brand-secondary<br>#0284c7</div>
+        <div class="swatch"><div class="swatch-dot" style="background:#f59e0b;"></div>--brand-gold<br>#f59e0b</div>
+        <div class="swatch"><div class="swatch-dot" style="background:#ef4444;"></div>--danger<br>#ef4444</div>
+      </div>
+
+      <h3 id="sec-states" style="margin:22px 0 8px;">Mô phỏng 3 trạng thái giao diện trực tiếp</h3>
+      <div class="state-grid">
+        <div class="state-box">
+          <span class="badge mb-12">Loading State</span>
+          <div class="shimmer" style="width:55%;"></div>
+          <div class="shimmer" style="width:92%;"></div>
+          <div class="shimmer" style="width:76%;"></div>
+          <p class="text-soft" style="font-size:0.84rem;margin-top:12px;">Đang tải dữ liệu <code>db.json</code> &amp; khởi tạo mô phỏng 3D...</p>
+        </div>
+        <div class="state-box">
+          <span class="badge badge-warn mb-12">Empty State</span>
+          <h4 style="margin-bottom:6px;">Chưa có bài nộp phù hợp</h4>
+          <p class="text-soft" style="font-size:0.84rem;margin-bottom:12px;">Thử đặt lại bộ lọc chuyên đề hoặc bắt đầu một bài luyện tập mới.</p>
+          <a class="btn btn-primary btn-sm" href="../pages/matrix-practice.html">+ Bắt đầu luyện tập</a>
+        </div>
+        <div class="state-box">
+          <span class="badge mb-12" style="background:rgba(239,68,68,.2);color:#fca5a5;">Error State</span>
+          <h4 style="margin-bottom:6px;">Không tải được dữ liệu chuyên đề</h4>
+          <p class="text-soft" style="font-size:0.84rem;margin-bottom:12px;">Kiểm tra kết nối hoặc mở bằng HTTP server thay vì <code>file://</code>.</p>
+          <button class="btn btn-glass btn-sm" type="button" onclick="alert('Đang thử tải lại dữ liệu db.json...')">↻ Thử tải lại</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.querySelectorAll('[data-filter]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var role = btn.getAttribute('data-filter');
+        document.querySelectorAll('#inventory-table tbody tr').forEach(function (row) {
+          row.style.display = (role === 'all' || row.getAttribute('data-owner') === role) ? '' : 'none';
+        });
+      });
+    });
+    var frame = document.getElementById('live-demo-frame');
+    var sel = document.getElementById('demo-page-select');
+    if (sel && frame) {
+      sel.addEventListener('change', function () { frame.src = sel.value; });
+      document.querySelectorAll('[data-width]').forEach(function (btn) {
+        btn.addEventListener('click', function () { frame.style.width = btn.getAttribute('data-width'); });
+      });
+    }
+  </script>
+</body>
+</html>
