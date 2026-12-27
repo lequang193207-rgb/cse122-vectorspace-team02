@@ -4,7 +4,7 @@
 - Bản Demo trực tuyến (Live Demo): https://lequang193207-rgb.github.io/cse122-vectorspace-team02/
 - Bảng Thiết kế & Demo Tương tác (Pre-Code Board): design/mockup-board.html
   (Live URL sau khi bật GitHub Pages: https://lequang193207-rgb.github.io/cse122-vectorspace-team02/design/mockup-board.html)
-- Bản Figma Design File: (kéo thả 4 tệp vector trong design/mockups/*.svg vào Figma rồi dán link chia sẻ của nhóm tại đây)
+- Bản Figma Design File (công khai): https://www.figma.com/design/k9Ep13w8Oi6IBeO4QEmFP7/VectorSpace-3D-%E2%80%94-BTL-02-Design?node-id=0-1
 
 ## Bộ 4 khung thiết kế SVG sẵn sàng nhập vào Figma (design/mockups/)
 1. design/mockups/sitemap-and-flows.svg     — Sơ đồ trang (Sitemap) & Luồng người dùng (User Flows)
