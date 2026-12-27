@@ -1120,7 +1120,7 @@
     }
 
     function openPlayer() {
-      const win = window.open(getPrefix() + 'player.html', 'vectorspace-audio', 'popup=yes,width=430,height=700');
+      const win = window.open(getPrefix() + 'pages/player.html', 'vectorspace-audio', 'popup=yes,width=430,height=700');
       if (!win) {
         statusEl.textContent = 'Trình duyệt đã chặn cửa sổ nhạc. Hãy cho phép cửa sổ bật lên cho trang này rồi bấm Phát lại.';
         return false;
