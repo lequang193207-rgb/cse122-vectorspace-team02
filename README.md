@@ -2,7 +2,7 @@
 
 Hệ thống hỗ trợ giảng dạy và học tập môn **Đại số tuyến tính** (CSE122 — BTL-02), **Nhóm 02** (Team 02).
 
-- **Demo trực tuyến:** https://lequang193207-rgb.github.io/cse122-vectorspace-team02/
+- **Demo trực tuyến:** https://phongduong312-tech.github.io/cse122-vectorspace-team02/
 - **Thiết kế Figma:** https://www.figma.com/design/k9Ep13w8Oi6IBeO4QEmFP7/VectorSpace-3D-%E2%80%94-BTL-02-Design?node-id=0-1
 - **Đề cương dự án:** https://vietcodedi.id.vn/projects/topics/2?class=46
 - **Bảng kiểm kê màn hình:** [docs/screen-list.md](docs/screen-list.md)
@@ -109,7 +109,7 @@ Khuyến nghị cách 1:
 - Đã kiểm tra liên kết nội bộ trong toàn bộ trang (297 liên kết, 0 liên kết hỏng).
 - Giao diện responsive với các breakpoint 1180px / 820px / 560px trong `css/responsive.css` (và các breakpoint bổ sung trong `css/style.css`).
 - Kiểm thử đa trình duyệt (Chrome, Edge, Firefox): đã kiểm tra hiển thị và điều hướng trên desktop (1440px) & mobile (390px) qua bản live GitHub Pages.
-- Bảng trình chiếu thiết kế & kiểm thử responsive: [design/mockup-board.html](https://lequang193207-rgb.github.io/cse122-vectorspace-team02/design/mockup-board.html).
+- Bảng trình chiếu thiết kế & kiểm thử responsive: [design/mockup-board.html](https://phongduong312-tech.github.io/cse122-vectorspace-team02/design/mockup-board.html).
 
 ## Giấy phép
 
