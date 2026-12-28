@@ -39,7 +39,7 @@ Mỗi chuyên đề có 2 mô phỏng 3D (tổng cộng **14 mô phỏng**), bà
 
 ## Công nghệ
 
-- **HTML5** ngữ nghĩa, **CSS3** thuần (`css/style.css`, `css/responsive.css`, `css/visitor-learning.css`, `css/player.css`).
+- **HTML5** ngữ nghĩa, **CSS3** thuần (`css/style.css`, `css/responsive.css`, `css/visitor-learning.css`).
 - **JavaScript** thuần (không cần bước build), **Three.js r128** (CDN cdnjs) cho mô phỏng 3D.
 - **Mock API:** `db.json` + `js/api.js` — đọc dữ liệu vào `localStorage` (khoá `vectorspace_public_demo_db_v1`), có bản dự phòng ngoại tuyến khi không tải được `db.json`.
 - Dữ liệu thực hành của luồng giảng viên (bài giảng, câu hỏi, bài tập, bài nộp) lưu trong `localStorage` (khoá `vectorspace_public_demo_workflows_v1`).
@@ -58,18 +58,17 @@ project-root/
 │   ├── figma-link.txt          # liên kết bản thiết kế Figma công khai
 │   ├── mockup-board.html       # bảng thiết kế & demo tương tác trước khi code
 │   └── mockups/                # 4 tệp SVG (sitemap, wireframe, mockup, UI kit & states)
-├── pages/                      # các màn hình (mỗi màn hình một tệp HTML, kể cả player.html)
+├── pages/                      # các màn hình (mỗi màn hình một tệp HTML)
 ├── assets/
 │   ├── images/                 # ảnh minh hoạ (.webp)
 │   ├── icons/                  # biểu tượng 7 chuyên đề & 3 vai trò (.svg)
 │   └── data/                   # đề tự luyện PDF
-├── css/                        # style.css, responsive.css, visitor-learning.css, player.css
+├── css/                        # style.css, responsive.css, visitor-learning.css
 ├── js/
 │   ├── api.js                  # mock API đọc db.json
 │   ├── main.js                 # khung dùng chung: header, footer, điều hướng, tiện ích
 │   ├── lectures-data.js        # học liệu bài giảng mẫu
 │   ├── lecture-exercises.js    # bài tập ôn tập theo bài giảng
-│   ├── player.js               # trình phát nhạc YouTube
 │   └── modules/                # auth, visitor, student, teacher, admin, review-sets, ...
 ├── db.json                     # dữ liệu mẫu (mock API)
 └── index.html                  # trang chủ (Khách)
