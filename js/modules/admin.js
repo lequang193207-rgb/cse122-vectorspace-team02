@@ -156,7 +156,7 @@
     const search = document.getElementById("au-search");
     const approveAll = document.getElementById("au-approve-all");
     const statuses = {
-      pending: ["Chờ phê duyệt", "badge-warn"],
+      pending: ["Chờ duyệt", "badge-warn"],
       active: ["Đang hoạt động", "badge-success"],
       disabled: ["Vô hiệu hóa", ""]
     };
